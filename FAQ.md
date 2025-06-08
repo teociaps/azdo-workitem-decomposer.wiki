@@ -1,0 +1,158 @@
+# Frequently Asked Questions (FAQ)
+
+Quick answers to common questions about Work Item Decomposer. For more help, visit [GitHub Discussions](https://github.com/teociaps/azdo-workitem-decomposer/discussions) or check our [Troubleshooting](Troubleshooting) guide.
+
+## 🚀 Getting Started
+
+### Q: How do I install and access the extension?
+
+**A:**
+
+1. **Install**: Visit the [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=teociaps.work-item-decomposer) → "Get it free" → select your organization
+2. **Access**: Right-click any work item in Boards, Backlogs, Sprints, or Query results → "Decompose work item"
+3. **Permissions**: You need "Contributor" access and work item creation permissions
+
+### Q: I can't see the "Decompose work item" option. Why?
+
+**A:** Check these common issues:
+
+- Extension installed and shared with your project
+- You have work item creation permissions
+- Try refreshing your browser or clearing cache
+- Ensure popup blockers aren't interfering
+
+## 🔧 Core Features
+
+### Q: What work item types can I create?
+
+**A:** All types in your Azure DevOps project:
+
+- **Standard**: Planning items, development items, testing items, issue tracking items
+- **Custom**: Any custom types from your process template
+- **Inherited**: Types from customized processes
+
+### Q: How deep can hierarchies go?
+
+**A:** No technical limit, but we recommend **3-4 levels maximum** for:
+
+- Better team comprehension
+- Optimal Azure DevOps performance
+- Easier maintenance
+
+### Q: What happens if creation fails?
+
+**A:** The extension has smart error handling:
+
+- ✅ Already created items remain
+- 📋 Detailed error messages provided
+- 🔄 You can retry or create remaining items manually
+- 💾 No data is lost
+
+## 🏗️ Configuration
+
+### Q: Does this work with custom processes?
+
+**A:** Yes! Works with all Azure DevOps process types:
+
+- ✅ Standard (Agile, Scrum, CMMI)
+- ✅ Inherited processes
+- ✅ Custom work item types and fields
+- ✅ Custom parent-child relationships
+
+### Q: How do I configure parent-child relationships?
+
+**A:** The extension automatically uses your process configuration:
+
+1. **Project Settings** → **Process** → Select your process
+2. Configure work item type relationships
+3. Extension follows these rules automatically
+
+### Q: Can I set default field values?
+
+**A:** Currently creates work items with:
+
+- ✅ Title and type (as specified)
+- ✅ Parent-child links
+- ✅ Process template defaults
+- 🔄 Custom field defaults coming in future releases
+
+## ⚡ Performance
+
+### Q: The extension seems slow. How to improve performance?
+
+**A:** Quick fixes:
+
+1. **Browser**: Use Chrome/Edge, close extra tabs, clear cache
+2. **Size**: Keep hierarchies under 50 items
+3. **Network**: Check internet connection
+4. **Timing**: Avoid peak Azure DevOps usage hours
+
+## 🐛 Common Issues
+
+### Q: Extension won't load
+
+**A:** Try this checklist:
+
+1. ✅ Refresh browser (Ctrl+F5)
+2. ✅ Clear cache and cookies
+3. ✅ Check extension is installed for your project
+4. ✅ Verify permissions
+5. ✅ Try incognito/private mode
+
+### Q: Missing custom work item types
+
+**A:** Ensure:
+
+- ✅ Types are configured in your process template
+- ✅ You have creation permissions
+- ✅ Types are enabled for your project
+- ✅ Not restricted in inherited processes
+
+### Q: Parent-child links missing
+
+**A:** Check if:
+
+- ✅ Process allows the parent-child relationship
+- ✅ You have link creation permissions
+- ✅ All work items created successfully
+- ✅ No network interruptions during creation
+
+## 🌍 Compatibility & Security
+
+### Q: What browsers and platforms are supported?
+
+**A:** Works on modern browsers with Azure DevOps Services (cloud):
+
+- **Browsers**: Chrome 80+, Edge 80+, Firefox 75+, Safari 13+
+- **Platform**: Azure DevOps Services Cloud
+
+### Q: Is my data secure?
+
+**A:** Absolutely! The extension:
+
+- ✅ Only accesses work items you choose to decompose
+- ✅ Communicates directly with Azure DevOps (no external servers)
+- ✅ Stores no data outside Azure DevOps
+
+## 🤝 Getting Help
+
+### Q: How can I get support or contribute?
+
+**A:** Multiple ways to engage:
+
+**🆘 Need Help:**
+
+- **Quick Questions**: [GitHub Discussions](https://github.com/teociaps/azdo-workitem-decomposer/discussions)
+- **Bug Reports**: [GitHub Issues](https://github.com/teociaps/azdo-workitem-decomposer/issues/new?template=bug_report.yml)
+- **User Guide**: This FAQ and [Troubleshooting](Troubleshooting)
+
+**🚀 Want to Contribute:**
+
+- **Feature Ideas**: [Feature Requests](https://github.com/teociaps/azdo-workitem-decomposer/issues/new?template=feature_request.yml)
+- **Code**: See our [Contributing Guide](Contributing)
+- **Documentation**: Help improve guides and examples
+- **Testing**: Try features and provide feedback
+
+---
+
+**Still need help?** Check our [Troubleshooting](Troubleshooting) guide or join the [community discussions](https://github.com/teociaps/azdo-workitem-decomposer/discussions)!

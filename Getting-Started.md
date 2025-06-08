@@ -1,0 +1,90 @@
+# Getting Started with Work Item Decomposer
+
+Welcome! This guide will help you install and start using the Work Item Decomposer extension in your Azure DevOps organization.
+
+## 📦 Installation
+
+### Step 1: Install from Marketplace
+
+1. Visit the [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=teociaps.work-item-decomposer)
+2. Click **"Get it free"**
+3. Select your Azure DevOps organization
+4. Click **"Install"**
+
+### Step 2: Grant Permissions
+
+The extension requires the following permissions to function properly:
+
+- **Read work items** - To access existing work item data
+- **Write work items** - To create new work items in hierarchies
+- **Read project and team** - To understand your project structure
+
+> [!NOTE]
+> Organization administrators can install extensions for the entire organization, or individual users can install them for specific projects (if permitted).
+
+## 🎯 First Steps
+
+### 1. Locate the Extension
+
+After installation, you can find **Work Item Decomposer** in several places within Azure DevOps:
+
+**Context Menus** (Right-click anywhere you see work items):
+
+- **Boards** - Right-click any work item card
+- **Backlogs** - Right-click any backlog item
+- **Sprints** - Right-click any sprint item
+- **Queries** - Right-click any work item in query results
+
+**Work Item Details**:
+
+- Open any work item
+- Click the **"..."** (more actions) button in the toolbar
+- Select **"Decompose work item"**
+
+### 2. View and Configure Project Settings (Optional)
+
+You can customize the extension's behavior and view the work item hierarchy it uses:
+
+1. Go to **Project Settings** → **Extensions** → **Work Item Decomposer**
+2. Configure general settings for the extension
+3. View the current work item type hierarchy configured for the project
+
+> [!TIP]
+> While configuration is optional, setting up general settings can make hierarchy creation more efficient!
+
+### 3. Create Your First Hierarchy
+
+Let's create a simple hierarchy:
+
+1. **Select a work item** - Navigate to any work item in your project
+2. **Open the decomposer** - Right-click and select "Decompose work item"
+3. **Build your structure**:
+   - Click **"+"** (Add Child) to add items beneath the current level
+   - Choose the work item type from the dropdown
+   - Enter a title for the new item
+   - Use **"+"** (Add Child) to add children to current level items
+4. **Save your hierarchy** - Click **"Save"** when ready
+
+## 🎨 Interface Overview
+
+### Main Panel
+
+- **Tree View**: Visual representation of your hierarchy
+- **Work Item Types**: Dropdown menus for selecting item types
+- **Action Buttons**: Add, remove, promote, and demote items
+- **Title Fields**: Editable names for each work item
+
+### Keyboard Shortcuts
+
+The extension supports full keyboard navigation. Press **`Alt + H`** while in the decomposer to see all available shortcuts.
+
+## 📖 Next Steps
+
+Now that you're set up, explore these topics:
+
+- **[Features](Features)** - Learn about all available features
+- **[Project Settings](Project-Settings)** - Advanced configuration options
+
+---
+
+_Need help? Check our [FAQ](FAQ), [Troubleshooting](Troubleshooting) or [create an issue](https://github.com/teociaps/azdo-workitem-decomposer/issues) on GitHub._
