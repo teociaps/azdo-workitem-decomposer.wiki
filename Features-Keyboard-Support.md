@@ -16,7 +16,8 @@ The extension automatically gains keyboard focus when it opens, so you can start
   <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/focus-area.png" alt="Extension Focus Area" width="500" />
 </p>
 
-> [!IMPORTANT] > **Focus Behavior**: The Work Item Decomposer automatically receives keyboard focus when opened, enabling immediate use of shortcuts. If you click elsewhere in Azure DevOps, simply click back inside the extension panel (highlighted area above) to restore keyboard control.
+> [!IMPORTANT]
+> **Focus Behavior**: The Work Item Decomposer automatically receives keyboard focus when opened, enabling immediate use of shortcuts. If you click elsewhere in Azure DevOps, simply click back inside the extension panel (highlighted area above) to restore keyboard control.
 
 **Technical Context:**
 

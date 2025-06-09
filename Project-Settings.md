@@ -49,7 +49,8 @@ Part of large item breakdown - created on {date}
 > [!NOTE]
 > When comments are disabled, the extension will not add any comments below the created work items.
 
-> [!TIP] > **Performance Consideration**: Disable comments when creating many work items at once. Comment creation can slow down the process, especially during large decompositions with dozens of items.
+> [!TIP]
+> **Performance Consideration**: Disable comments when creating many work items at once. Comment creation can slow down the process, especially during large decompositions with dozens of items.
 
 ## 🌳 Hierarchy Viewer
 
