@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/marketplace/logo_lg.png" alt="Work Item Decomposer Logo" width="64" height="64" align="left" />
+<img src="https://github.com/teociaps/azdo-workitem-decomposer/blob/main/marketplace/logo_lg.png" alt="Work Item Decomposer Logo" width="64" height="64" align="left" />
 
-# Work Item Decomposer 🚀
+# Work Item Decomposer
 
 **Transform how you create work item hierarchies in Azure DevOps.** Build complete multi-level structures instantly, instead of creating and linking items one by one.
 
@@ -48,7 +48,8 @@
 ✅ **Keyboard Friendly** - Full keyboard navigation for power users  
 ✅ **Theme Aware** - Beautiful in both light and dark themes
 
-> [!TIP] > **Pro tip:** Bookmark this page for quick access to essential information!
+> [!TIP]
+> **Pro tip:** Bookmark this page for quick access to essential information!
 
 ---
 
