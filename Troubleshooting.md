@@ -158,7 +158,7 @@ Having issues with Work Item Decomposer? This guide helps you quickly resolve co
 4. **Steps**: Exact steps that reproduce the issue
 5. **Context**: What you were trying to accomplish
 
-### 🆘 Support Channels
+**🆘 Support Channels**
 
 | **Type**           | **Best For**         | **Where**                                                                                                | **Response Time** |
 | ------------------ | -------------------- | -------------------------------------------------------------------------------------------------------- | ----------------- |

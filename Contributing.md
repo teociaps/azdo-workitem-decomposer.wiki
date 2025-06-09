@@ -12,13 +12,13 @@ Thank you for considering contributing to the Azure DevOps Work Item Decomposer 
 
 ## 🌟 How to Contribute
 
-### 💻 Code
+### 🛠️ Code
 
 - Fix bugs or add features
 - Improve performance
 - Follow existing code patterns
 
-### 📚 Documentation
+### 📝 Documentation
 
 - Update user guides
 - Add code comments

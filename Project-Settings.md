@@ -2,7 +2,7 @@
 
 Configure Work Item Decomposer extension settings and view your project's work item type hierarchy.
 
-## 🛠️ Accessing Settings
+## ⚙️ Accessing Settings
 
 1. **Navigate to Project Settings** in Azure DevOps
 2. **Find "Work Item Decomposer"** under Extensions
@@ -52,7 +52,7 @@ Part of large item breakdown - created on {date}
 > [!TIP]
 > **Performance Consideration**: Disable comments when creating many work items at once. Comment creation can slow down the process, especially during large decompositions with dozens of items.
 
-## 🌳 Hierarchy Viewer
+## 📊 Hierarchy Viewer
 
 ### Project Work Item Type Configuration
 

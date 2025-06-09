@@ -36,14 +36,14 @@ This page tracks all releases of the Azure DevOps Work Item Decomposer extension
 
 ---
 
-### Installation
+### 🔗 Installation
 
 1. Visit the [Azure DevOps Marketplace](https://marketplace.visualstudio.com/items?itemName=teociaps.work-item-decomposer)
 2. Click "Get it free"
 3. Install to your Azure DevOps organization
 4. Configure in Project Settings → Extensions
 
-### Support & Community
+### 🆘 Support & Community
 
 - **Documentation** - Complete guides in this wiki
 - **Bug Reports** - [GitHub Issues](https://github.com/teociaps/azdo-workitem-decomposer/issues/new?template=bug_report.yml)
