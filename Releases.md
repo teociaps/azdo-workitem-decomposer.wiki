@@ -32,7 +32,3 @@ For a complete list of all releases, including pre-releases and detailed changel
 - **Documentation** - Complete guides in this wiki
 - **Bug Reports** - [GitHub Issues](https://github.com/teociaps/azdo-workitem-decomposer/issues/new?template=bug_report.yml)
 - **Questions** - [GitHub Discussions](https://github.com/teociaps/azdo-workitem-decomposer/discussions)
-
----
-
-⭐ [Star the repository](https://github.com/teociaps/azdo-workitem-decomposer) for release notifications
