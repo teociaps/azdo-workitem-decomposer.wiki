@@ -9,7 +9,7 @@
 1. **[Install](https://marketplace.visualstudio.com/items?itemName=teociaps.work-item-decomposer)** from Azure DevOps Marketplace
 2. **Right-click any work item** in Boards, Backlogs, or Sprints
 3. **Select "Decompose work item"** from the context menu
-4. **Build your hierarchy** and click "Create Work Items"
+4. **Build your hierarchy** and click "Save"
 
 ## 🎯 Quick Reference
 
@@ -18,7 +18,7 @@
 | What You Can Do                    | How to Do It                                         |
 | ---------------------------------- | ---------------------------------------------------- |
 | **Create multi-level hierarchies** | Right-click any work item → "Decompose work item"    |
-| **Design and build structures**    | Design structure & click "Create Work Items"         |
+| **Design and build structures**    | Design structure & click "Save"         |
 | **Use with any process**           | Works with all Azure DevOps processes & work types   |
 | **Navigate with keyboard**         | Tab, arrows, Enter, Escape for power users           |
 | **Configure extension settings**   | Project Settings → Extensions → Work Item Decomposer |
