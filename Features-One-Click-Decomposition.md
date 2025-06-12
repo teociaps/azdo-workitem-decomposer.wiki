@@ -79,7 +79,7 @@ Click "Save" and watch as:
 
 - All work items are created in the correct order
 - Parent-child relationships are established automatically
-- Fields are inherited from parent items where configured
+- Fields like area and iteration paths are inherited from parent items automatically
 
 ## Example Hierarchies
 
