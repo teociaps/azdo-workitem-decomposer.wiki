@@ -4,19 +4,28 @@ This page tracks all releases of the Azure DevOps Work Item Decomposer extension
 
 ## Current Release
 
+### [Version 1.0.1](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.0.1)
+
+**Released:** 16th June 2025
+
+✨ **Improvements** - This patch release includes minor enhancements based on user feedback.
+
+[**📝 View Full Release Notes & Download**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.0.1)
+
+## Previous Releases
+
+<details>
+<summary><strong>View All Previous Releases</strong></summary>
+
 ### [Version 1.0.0](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.0.0)
 
 **Released:** 9th June 2025
 
 🎉 **Initial Release** - The first stable version of the Azure DevOps Work Item Decomposer extension.
 
-[**📝 View Full Release Notes & Download**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.0.0)
+[**📝 View Release Notes**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.0.0)
 
-## All Releases
-
-For a complete list of all releases, including pre-releases and detailed changelogs, visit:
-
-🔗 **[GitHub Releases Page](https://github.com/teociaps/azdo-workitem-decomposer/releases)**
+</details>
 
 ---
 
