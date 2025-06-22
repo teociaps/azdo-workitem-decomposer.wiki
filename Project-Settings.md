@@ -73,6 +73,37 @@ Part of large item breakdown - created on {date}
 > [!TIP]
 > **Performance Consideration**: Disable comments when creating many work items at once. Comment creation can slow down the process, especially during large decompositions with dozens of items.
 
+### Delete Confirmation Settings
+
+Configure safety measures when removing work items from hierarchies to prevent accidental deletions:
+
+#### Enable/Disable Delete Confirmation
+
+- **Enable Delete Confirmation** - Show confirmation prompts when deleting work items
+- **Disable Delete Confirmation** - Allow immediate deletion without confirmation (not recommended)
+
+#### Confirmation Options
+
+When delete confirmation is enabled, you can configure:
+
+- **Confirmation Only for Items with Children** - Skip confirmation for leaf items without children
+- **Visual Cues** - Enhanced visual feedback during confirmation mode with red highlighting
+
+#### Safety Features
+
+The delete confirmation system provides:
+
+- **Visual Highlighting** - Red background covers items being deleted and all their children
+- **Keyboard Support** - Platform-aware shortcuts
+- **Interaction Blocking** - All other UI elements disabled during confirmation mode
+- **Clear Actions** - Confirm with checkmark button or cancel with X button
+
+> [!IMPORTANT]
+> **Recommended Setting**: Keep delete confirmation enabled, especially in team environments, to prevent accidental removal of work item hierarchies.
+
+> [!TIP]
+> **Best Practice**: Enable "Confirmation Only for Items with Children" to balance safety with efficiency - you'll get confirmations for critical deletions but can quickly remove leaf items.
+
 ## 📊 Hierarchy Viewer
 
 ### Project Work Item Type Configuration

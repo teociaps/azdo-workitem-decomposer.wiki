@@ -76,6 +76,16 @@ Quick answers to common questions about Work Item Decomposer. For more help, vis
 - ✅ Process template defaults
 - 🔄 Custom field defaults coming in future releases
 
+### Q: How does delete confirmation work?
+
+**A:** The extension provides configurable delete confirmation:
+
+- ✅ **Visual confirmation** - Red highlighting shows items being deleted
+- ✅ **Keyboard shortcuts** - Provides shortcuts for confirmation or cancellation
+- ✅ **Configurable settings** - Enable/disable confirmation in Project Settings
+- ✅ **Flexible settings** - Configure in Project Settings for your team's needs
+- ✅ **Child protection** - Option to require confirmation only for items with children
+
 ## ⚡ Performance
 
 ### Q: The extension seems slow. How to improve performance?

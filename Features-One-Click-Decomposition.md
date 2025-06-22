@@ -40,6 +40,7 @@ The interface provides:
 - **Type Selectors** for choosing work item types at each level
 - **Real-time Preview** of the structure you're building
 - **Promote/Demote Controls** - Move items up or down hierarchy levels easily
+- **Delete Confirmation** - Safe item removal with visual feedback and keyboard shortcuts (if enabled in settings)
 
 ### 3. Flexible Hierarchy Adjustments
 
@@ -64,7 +65,27 @@ Move items down one level in the hierarchy:
 > [!TIP]
 > Use promotion and demotion to quickly reorganize your hierarchy structure as you design it, without having to delete and recreate items. This lets you experiment with different structures until you find the perfect organization.
 
-### 4. Smart Defaults
+### 4. Safe Hierarchy Editing
+
+The extension includes comprehensive safety features for editing hierarchies:
+
+#### Delete Confirmation System
+
+- **Visual Feedback** - Red highlighting shows items being deleted and their children
+- **Keyboard Shortcuts** - Shortcuts for confirmation or cancellation
+- **Interaction Blocking** - All other UI disabled during confirmation to prevent mistakes
+- **Configurable Safety** - Adjust settings for confirmation requirements in Project Settings
+
+#### Smart Deletion Protection
+
+- **Child Protection** - Option to require confirmation only for items with children
+- **Visual Cues** - Enhanced highlighting makes deletion impact clear
+- **Cancel Anytime** - Escape key or cancel button exits confirmation mode
+
+> [!IMPORTANT]
+> Delete confirmation settings can be configured in [Project Settings](Project-Settings#delete-confirmation-settings) to match your team's safety preferences.
+
+### 5. Smart Defaults
 
 The extension suggests appropriate child types based on your process:
 
@@ -73,7 +94,7 @@ The extension suggests appropriate child types based on your process:
 - **Small Work Items** → suggests implementation tasks
 - **Custom Types** → follows your process template rules
 
-### 5. Save and Create
+### 6. Save and Create
 
 Click "Save" and watch as:
 

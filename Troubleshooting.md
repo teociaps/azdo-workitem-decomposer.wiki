@@ -105,6 +105,24 @@ Having issues with Work Item Decomposer? This guide helps you quickly resolve co
 - **Field Rules**: Check for conditional rules that prevent batch creation
 - **Manual Population**: Add required fields after creation if needed
 
+#### Delete Confirmation Not Working
+
+**Solutions:**
+
+- **Settings Check**: Verify delete confirmation is enabled in Project Settings
+- **Keyboard Focus**: Ensure extension panel has focus before using the shortcuts
+- **Browser Compatibility**: Try different browser if shortcuts don't respond
+- **Permission Check**: Confirm you have work item editing permissions
+
+#### Delete Confirmation Shortcuts Not Responding
+
+**Solutions:**
+
+- **Focus Restoration**: Click inside the extension panel to restore keyboard focus
+- **Platform Detection**: Verify correct shortcuts shown
+- **Extension Context**: Ensure you're in the hierarchy builder, not Azure DevOps interface
+- **Conflicting Shortcuts**: Check for browser or OS shortcuts that might interfere
+
 ### 🔐 Authentication Issues
 
 #### "HostAuthorizationNotFound" Error
