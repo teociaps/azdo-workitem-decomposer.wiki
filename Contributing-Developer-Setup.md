@@ -51,8 +51,27 @@ Get your development environment ready to contribute.
    AZURE_DEVOPS_EXT_PAT=your_personal_access_token
    ```
 
-   > [!IMPORTANT]
-   > Never commit your `.env` file to version control!
+> [!IMPORTANT]
+> Never commit your `.env` file to version control!
+
+6. **Update extension publisher**
+
+   Edit `vss-extension.json` and change the publisher to your own:
+
+   ```json
+   {
+     "publisher": "your-publisher-name",
+     // ...rest of the configuration
+   }
+   ```
+
+> [!NOTE]
+> This prevents conflicts with the original extension when testing locally. 
+> 
+> **Need a publisher account?** Create one at the [Visual Studio Marketplace](https://marketplace.visualstudio.com/manage) - it's free and only takes a few minutes to set up.
+
+> [!IMPORTANT]
+> Do NOT commit these changes to `vss-extension.json` when creating pull requests! This file should only be modified for local development and testing.
 
 ## 📁 Project Structure
 
