@@ -29,6 +29,15 @@ The extension automatically detects your permission level and adjusts the interf
 - **✅ View all settings** - See current configuration
 - **✅ Modify settings** - Change extension configuration and preferences
 - **✅ Configure tag inheritance** - Set up automatic tag propagation through work item hierarchies and assign specific tags to different work item types
+- **✅ Manage user permissions** - Grant settings edit access to specific non-admin users
+- **✅ Save changes** - Apply settings to the project
+
+#### For Non-Admin Users with Granted Permissions
+
+- **✅ View settings** - See current project configuration
+- **✅ Modify most settings** - Change extension configuration and preferences
+- **✅ Configure tag inheritance** - Set up automatic tag propagation
+- **❌ Cannot manage user permissions** - User permissions section is admin-only
 - **✅ Save changes** - Apply settings to the project
 
 #### For Regular Users
@@ -36,6 +45,27 @@ The extension automatically detects your permission level and adjusts the interf
 - **✅ View settings** - See current project configuration (read-only)
 - **❌ Cannot modify** - Settings controls are disabled
 - **❌ Cannot save** - Save button is disabled with helpful tooltip
+
+### User Permissions Management
+
+Project administrators can grant specific non-admin users the ability to edit extension settings without making them project administrators.
+
+#### Admin-Only Access
+
+- **User Selection** - Use Azure DevOps Identity Picker to search and select users
+- **Permission Granting** - Selected users gain edit access to all settings (except user permissions management)
+- **Automatic Filtering** - System excludes project administrators and non-team members
+
+#### How It Works
+
+When administrators grant permissions to users:
+
+- **Granted Users** - Can modify most extension settings but cannot manage user permissions
+- **Regular Users** - Continue to see read-only settings
+- **Admins** - Retain full control over all settings and user permissions
+
+> [!NOTE]
+> User permissions management is exclusively available to project administrators to maintain security and prevent unauthorized access escalation.
 
 ### Comment Creation Settings
 
@@ -178,11 +208,15 @@ Large Item
 
 #### Project Administrator Experience
 
-As a Project Administrator, you have full access to modify all extension settings, save changes, configure comment behavior, and set up automatic tagging for your project.
+As a Project Administrator, you have full access to modify all extension settings, manage user permissions, save changes, configure comment behavior, and set up automatic tagging for your project.
 
 #### Non-Administrator Experience
 
-Non-administrators can view current settings but cannot make changes. The interface shows a read-only mode with disabled controls and helpful explanations.
+Non-administrators can view current settings but cannot make changes unless they have been granted edit permissions by a project administrator. The interface shows a read-only mode with disabled controls and helpful explanations.
+
+#### Users with Granted Permissions
+
+Users who have been granted edit access by administrators can modify most extension settings but cannot manage user permissions themselves.
 
 ### Getting Administrator Access
 
