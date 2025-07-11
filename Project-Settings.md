@@ -16,9 +16,10 @@ The extension provides a dedicated settings area with three main sections:
 
 ## ⚙️ Settings Menu
 
-> [!IMPORTANT] > **Admin-Only Configuration**: Only users with **Project Administrator** permissions can modify extension settings.
+> [!IMPORTANT]
+> **Permission-Based Configuration**: Only users with **Project Administrator** permissions or users granted edit access by administrators can modify extension settings.
 >
-> **Why Admin-Only?** The extension's permission system ensures that only authorized users can modify project-wide settings, maintaining security and preventing unauthorized changes that could affect the entire team's workflow.
+> **Why Permission-Based?** The extension's permission system ensures that only authorized users can modify project-wide settings, maintaining security and preventing unauthorized changes that could affect the entire team's workflow.
 
 ### Permission Requirements
 
