@@ -16,6 +16,9 @@ The extension provides a dedicated settings area with three main sections:
 
 ## ⚙️ Settings Menu
 
+> [!NOTE]
+> **Autosave Enabled**: All extension settings are automatically saved as you make changes. No manual save action is required.
+
 > [!IMPORTANT]
 > **Permission-Based Configuration**: Only users with **Project Administrator** permissions or users granted edit access by administrators can modify extension settings.
 >
@@ -28,24 +31,21 @@ The extension automatically detects your permission level and adjusts the interf
 #### For Project Administrators
 
 - **✅ View all settings** - See current configuration
-- **✅ Modify settings** - Change extension configuration and preferences
+- **✅ Modify settings** - Change extension configuration and preferences (automatically saved)
 - **✅ Configure tag inheritance** - Set up automatic tag propagation through work item hierarchies and assign specific tags to different work item types
 - **✅ Manage user permissions** - Grant settings edit access to specific non-admin users
-- **✅ Save changes** - Apply settings to the project
 
 #### For Non-Admin Users with Granted Permissions
 
 - **✅ View settings** - See current project configuration
-- **✅ Modify most settings** - Change extension configuration and preferences
+- **✅ Modify most settings** - Change extension configuration and preferences (automatically saved)
 - **✅ Configure tag inheritance** - Set up automatic tag propagation
 - **❌ Cannot manage user permissions** - User permissions section is admin-only
-- **✅ Save changes** - Apply settings to the project
 
 #### For Regular Users
 
 - **✅ View settings** - See current project configuration (read-only)
 - **❌ Cannot modify** - Settings controls are disabled
-- **❌ Cannot save** - Save button is disabled with helpful tooltip
 
 ### User Permissions Management
 
@@ -166,7 +166,7 @@ The new card-based interface provides:
 
 #### User Experience Features
 
-- **Auto-Save** - All changes are automatically saved as you make them
+- **Autosave** - All changes are automatically saved as you make them
 - **Real-Time Feedback** - Visual indicators show when settings are being saved, successfully saved, or if there's an error
 - **Quick Access to Hierarchy View** - One-click button to view your work item hierarchies
 
@@ -209,7 +209,7 @@ Large Item
 
 #### Project Administrator Experience
 
-As a Project Administrator, you have full access to modify all extension settings, manage user permissions, save changes, configure comment behavior, and set up automatic tagging for your project.
+As a Project Administrator, you have full access to modify all extension settings, manage user permissions, configure comment behavior, and set up automatic tagging for your project. All changes are automatically saved as you make them.
 
 #### Non-Administrator Experience
 
