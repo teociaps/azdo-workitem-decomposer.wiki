@@ -83,7 +83,7 @@ The extension includes comprehensive safety features for editing hierarchies:
 - **Cancel Anytime** - Escape key or cancel button exits confirmation mode
 
 > [!IMPORTANT]
-> Delete confirmation settings can be configured in [Project Settings](Project-Settings#delete-confirmation-settings) to match your team's safety preferences.
+> Delete confirmation settings can be configured in [Delete Confirmation Settings](Project-Settings-Delete-Confirmation) to match your team's safety preferences.
 
 ### 5. Smart Defaults
 

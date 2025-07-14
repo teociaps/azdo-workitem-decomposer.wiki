@@ -6,6 +6,11 @@
 
 - [Installation & Setup](Getting-Started)
 - [Project Settings](Project-Settings)
+  - [Permission Management](Project-Settings-Permissions)
+  - [Comment Configuration](Project-Settings-Comments)
+  - [Delete Confirmation](Project-Settings-Delete-Confirmation)
+  - [Work Item Types](Project-Settings-Work-Item-Types)
+  - [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
 
 ### ✨ Features
 
