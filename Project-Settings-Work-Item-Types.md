@@ -63,6 +63,9 @@ Each work item type can have its own assignment behavior, allowing you to config
 > [!NOTE]
 > Assignment settings work independently for each work item type, allowing flexible assignment strategies across your hierarchy.
 
+> [!IMPORTANT]
+> The highest work item type in your process hierarchy (e.g., Epic in Agile, Feature in Scrum) will not show assignment options since these items cannot be created from within the extension - they can only be decomposed into child items.
+
 ## 📚 Related Settings
 
 - [Permission Management](Project-Settings-Permissions) - Control who can modify settings
