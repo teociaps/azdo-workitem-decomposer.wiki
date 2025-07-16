@@ -36,6 +36,33 @@ Inherit tags from all parent work items up the hierarchy.
 > [!TIP]
 > Configure inheritance settings first, then add specific tags for each work item type.
 
+## 👤 Assignment Settings
+
+Configure automatic assignment behavior for newly created work items during decomposition.
+
+### Assignment Behaviors
+
+Choose how work items should be assigned when created:
+
+#### No Assignment (Default)
+
+Work items are left unassigned after creation.
+
+#### Assign to Decomposing Item Assignee
+
+New work items inherit the assignee from the original work item being decomposed.
+
+#### Assign to Current User (Creator)
+
+New work items are assigned to the person using the decomposer extension.
+
+### Per Work Item Type Configuration
+
+Each work item type can have its own assignment behavior, allowing you to configure different assignment strategies based on the type of work item being created.
+
+> [!NOTE]
+> Assignment settings work independently for each work item type, allowing flexible assignment strategies across your hierarchy.
+
 ## 📚 Related Settings
 
 - [Permission Management](Project-Settings-Permissions) - Control who can modify settings

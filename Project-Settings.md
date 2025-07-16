@@ -29,7 +29,7 @@ Project Settings
 ├── 🔐 Permission Management - Who can modify settings
 ├── 💬 Comment Configuration - Automatic comments on work items
 ├── ⚠️ Delete Confirmation - Safety measures for deletions
-├── 🏷️ Work Item Types - Type management and automatic tagging
+├── 🏷️ Work Item Types - Tagging, and assignments
 └── 📊 Hierarchy Viewer - View work item relationships
 ```
 
@@ -65,12 +65,13 @@ Set up safety measures to prevent accidental work item deletions.
 
 ### 🏷️ [Work Item Types](Project-Settings-Work-Item-Types)
 
-Manage work item type configurations and automatic tagging behavior.
+Manage work item type configurations, automatic tagging, and assignment behavior.
 
 **Key Features:**
-
 - Automatic tag assignment
 - Tag inheritance options
+- Assignment settings per work item type
+- Visual management interface
 
 ### 📊 [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
 
