@@ -2,6 +2,10 @@
 
 Configure safety measures to prevent accidental work item deletions.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/project-settings_delete-confirmation.png" alt="Project Settings" width="80%" style="border-radius: 12px;" />
+</p>
+
 ## ⚠️ Confirmation Options
 
 ### Enable/Disable

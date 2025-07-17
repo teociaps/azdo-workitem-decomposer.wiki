@@ -74,6 +74,11 @@ Let's create a simple hierarchy:
 - **Action Buttons**: Add, remove, promote, and demote items
 - **Title Fields**: Editable names for each work item
 
+<br />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/decomposer-main-panel.png" alt="Project Settings" width="65%" style="border-radius: 12px;" />
+</p>
+
 ### Keyboard Shortcuts
 
 The extension supports full keyboard navigation. Press **`Alt + H`** while in the decomposer to see all available shortcuts.

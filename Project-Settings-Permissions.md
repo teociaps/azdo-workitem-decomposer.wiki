@@ -5,6 +5,10 @@ Control who can modify Work Item Decomposer extension settings.
 > [!IMPORTANT]
 > Only Project Administrators and users granted edit access can modify extension settings.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/project-settings_user-permissions.png" alt="Project Settings" width="80%" style="border-radius: 12px;" />
+</p>
+
 ## 🔐 Permission Levels
 
 ### Project Administrators

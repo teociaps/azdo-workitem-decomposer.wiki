@@ -8,6 +8,10 @@ Configure work item type behavior and automatic tagging when items are created t
 - **Live Tag Counter** - See tag count for each work item type at a glance
 - **Smart Tag Picker** - Prevents duplicate tags and shows only available options
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/project-settings_wit-management.png" alt="Project Settings" width="80%" style="border-radius: 12px;" />
+</p>
+
 ## 🏷️ Automatic Tagging
 
 Configure how tags are automatically applied to work items during creation.

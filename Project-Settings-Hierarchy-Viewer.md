@@ -6,14 +6,9 @@ View your project's work item type relationships through a tree structure.
 
 The Hierarchy Viewer displays work item relationships as a visual tree:
 
-```
-Epic
-└── Feature
-    ├── User Story
-    │   └── Task
-    └── Bug
-        └── Task
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/project-settings_wit-hierarchy-viewer.png" alt="Project Settings" width="30%" style="border-radius: 12px;" />
+</p>
 
 ## 🔍 Information Displayed
 

@@ -2,6 +2,10 @@
 
 Control automatic comments on newly created work items.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/docs/project-settings_comments.png" alt="Project Settings" width="80%" style="border-radius: 12px;" />
+</p>
+
 ## 💬 Comment Settings
 
 ### Enable/Disable Comments
