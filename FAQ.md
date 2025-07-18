@@ -127,6 +127,38 @@ Quick answers to common questions about Work Item Decomposer. For more help, vis
 - ✅ All work items created successfully
 - ✅ No network interruptions during creation
 
+### Q: I don't see the new features from the latest version
+
+**A:** The extension updates automatically, but sometimes requires manual action:
+
+1. **Check Organization Settings**:
+   - Go to **Organization Settings** → **Extensions**
+   - Find "Work Item Decomposer" in the list
+   - Look for any pending authorization requests
+
+2. **Clear browser cache**:
+   - Clear browser cache and cookies
+   - Hard refresh with Ctrl+F5
+   - Try opening in incognito/private mode
+
+3. **Verify extension version**:
+   - Check the extension version in Organization Settings
+   - Compare with the [latest release](https://github.com/teociaps/azdo-workitem-decomposer/releases)
+
+### Q: Why don't I see the latest version installed?
+
+**A:** Extension updates may be delayed for several reasons:
+
+- ✅ **Automatic Updates**: Most updates install automatically within 24-48 hours
+- ⚠️ **Permission Changes**: New versions requiring additional permissions need manual authorization
+- ⚠️ **Scope Changes**: Updates with expanded scopes require admin approval
+- 🔄 **Organization Policy**: Some organizations have automatic updates disabled
+
+**To resolve**:
+1. Check **Organization Settings** → **Extensions** for pending updates
+2. Ask your Azure DevOps administrator to authorize the update
+3. Ensure your organization allows automatic extension updates
+
 ## 🌍 Compatibility & Security
 
 ### Q: What browsers and platforms are supported?
@@ -143,6 +175,8 @@ Quick answers to common questions about Work Item Decomposer. For more help, vis
 - ✅ Only accesses work items you choose to decompose
 - ✅ Communicates directly with Azure DevOps (no external servers)
 - ✅ Stores no data outside Azure DevOps
+
+For detailed privacy information, see our [Privacy Policy](https://github.com/teociaps/azdo-workitem-decomposer/blob/main/PRIVACY.md).
 
 ## 🤝 Getting Help
 
