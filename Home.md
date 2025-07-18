@@ -46,7 +46,7 @@
 ✅ **Work Anywhere** - Available in Boards, Backlogs, Sprints, and Queries  
 ✅ **Fully Customizable** - Supports all work item types and processes  
 ✅ **Keyboard Friendly** - Full keyboard navigation for power users  
-✅ **Theme Aware** - Beautiful in both light and dark themes
+✅ **Theme Aware** - Beautiful in both light and dark themes  
 ✅ **Safe Operations** - Configurable delete confirmation prevents accidental removals
 
 > [!TIP]
