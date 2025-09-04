@@ -16,6 +16,9 @@ The Hierarchy Viewer displays work item relationships as a visual tree:
 - **Allowed Relationships** - Valid work item type connections
 - **Custom Process Types** - Organization-specific work item types
 
+> [!NOTE]
+> The Hierarchy Viewer reflects the work item relationships for the current project and shows the project-level Bugs configuration (Project Settings does not include a team selection).
+
 ## 🎯 Use Cases
 
 ### Planning & Design

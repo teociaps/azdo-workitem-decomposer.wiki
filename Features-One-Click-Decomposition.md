@@ -94,6 +94,9 @@ The extension suggests appropriate child types based on your process:
 - **Small Work Items** → suggests implementation tasks
 - **Custom Types** → follows your process template rules
 
+> [!NOTE]
+> Bugs behavior is applied based on the selected Team when opening the decomposer from Boards, Backlogs or Sprints (AsRequirements / AsTasks / Off). Because Query results lack a team context, the decomposer invoked from Queries will use the project-level Bugs configuration.
+
 ### 6. Save and Create
 
 Click "Save" and watch as:

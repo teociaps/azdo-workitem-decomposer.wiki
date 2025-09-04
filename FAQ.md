@@ -59,6 +59,16 @@ Quick answers to common questions about Work Item Decomposer. For more help, vis
 - ✅ Custom work item types and fields
 - ✅ Custom parent-child relationships
 
+### Q: How are Bugs handled? I see different behaviors across teams.
+
+**A:** Azure DevOps allows each Team to choose how Bugs are handled on backlogs (BugsBehavior). The decomposer respects that team setting when opened from Boards, Backlogs or Sprints:
+
+- **AsRequirements** — Bugs behave like requirement-level items (User Stories) and can have Tasks as children.
+- **AsTasks** — Bugs behave like tasks and cannot have children.
+- **Off** — Bugs are excluded from backlogs/boards and not included in hierarchy rules.
+
+When you use the decomposer from Query results there is no team selection available, so the extension uses the project-level/general Bugs configuration instead.
+
 ### Q: How do I configure parent-child relationships?
 
 **A:** The extension automatically uses your process configuration:

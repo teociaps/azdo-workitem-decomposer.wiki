@@ -69,6 +69,20 @@ Automatically detects and works with any custom work item types your organizatio
 - **Architecture & Design** - Architecture Decisions, Design Documents, Technical Spikes
 - **Project Management** - Milestones, Deliverables, Risk Items
 - **Any Custom Type** - The extension adapts to any work item type you've defined, regardless of naming or purpose
+- **Any Custom Type** - The extension adapts to any work item type you've defined, regardless of naming or purpose
+
+### Bugs Behavior (Team-specific)
+
+The extension respects Azure DevOps' configurable Bugs behavior. Bugs can be handled three ways at the team level:
+
+- **BugsBehavior.AsRequirements**: Bugs appear at the same level as requirements (e.g. User Stories).
+- **BugsBehavior.AsTasks**: Bugs appear at the same level as Tasks and act like tasks. They become children of requirement-level items.
+- **BugsBehavior.Off**: Bugs are excluded from backlogs and boards and are not managed by hierarchy rules.
+
+When opening the decomposer from Boards, Backlogs or Sprints the panel applies the selected Team's Bugs behavior, updating the hierarchy view accordingly.
+
+> [!NOTE]
+> Query results do not expose a team selection, so decomposer operations started from Queries use the project/general Bugs configuration.
 
 > [!IMPORTANT]
 > Custom work item types are automatically detected when you open the decomposer, ensuring immediate compatibility without manual configuration.
