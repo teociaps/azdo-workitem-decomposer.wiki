@@ -53,6 +53,16 @@ Configure automatic comment creation on newly created work items.
 - Enable/disable automatic comments
 - Custom comment templates
 
+### ⚡️ [Batch Creation](Project-Settings-Batch-Creation)
+
+Splits large create operations into parallel batches and auto-adjusts batch size and concurrency.
+
+**Key Features:**
+
+- Parallelized creation to increase throughput
+- Adaptive batch size and concurrency based on workload
+- Safe default enabled for common scenarios
+
 ### ⚠️ [Delete Confirmation](Project-Settings-Delete-Confirmation)
 
 Set up safety measures to prevent accidental work item deletions.
@@ -68,6 +78,7 @@ Set up safety measures to prevent accidental work item deletions.
 Manage work item type configurations, automatic tagging, and assignment behavior.
 
 **Key Features:**
+
 - Automatic tag assignment
 - Tag inheritance options
 - Assignment settings per work item type

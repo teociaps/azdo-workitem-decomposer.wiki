@@ -107,6 +107,14 @@ When you use the decomposer from Query results there is no team selection availa
 3. **Network**: Check internet connection
 4. **Timing**: Avoid peak Azure DevOps usage hours
 
+### Q: What is "Batch Creation" and when should I use it?
+
+**A:** Batch Creation is a performance feature that splits work item creation into parallel batches when you decompose large hierarchies. It is enabled by default and the system will automatically use batches when the number of items to create is high. In most cases you can leave it enabled to get the best performance — it's adaptive and chooses batch sizes and concurrency automatically.
+
+### Q: Will Batch Creation change the order of work item IDs?
+
+**A:** Yes — when Batch Creation is enabled, work item IDs may not be strictly sequential because multiple creation requests are processed concurrently. This is expected behavior and does not affect parent-child relationships or links between work items. If your process requires strictly sequential IDs, you can disable Batch Creation to fall back to sequential creation.
+
 ## 🐛 Common Issues
 
 ### Q: Extension won't load
