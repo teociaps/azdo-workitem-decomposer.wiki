@@ -15,11 +15,6 @@ Keep Batch Creation enabled (default) to get the best performance for large oper
 - **Enabled (default)** - Adaptive batching is used automatically for large creations.
 - **Disabled** - Forces sequential creation. Use this only for small hierarchies or when strictly sequential IDs are required.
 
-### Quick behavior notes
-
-- IDs may not be strictly sequential when batching is active — this is expected and doesn't impact links or hierarchy.
-- If some items fail, successfully created items remain and the UI shows details so you can retry.
-
 > [!TIP]
 > For best performance, leave Batch Creation enabled. Disable only when you need strict ordering or while troubleshooting.
 
