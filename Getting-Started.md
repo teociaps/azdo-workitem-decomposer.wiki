@@ -47,10 +47,11 @@ You can customize the extension's behavior and view the work item hierarchy it u
 
 1. Go to **Project Settings** → **Extensions** → **Work Item Decomposer**
 2. Configure general settings for the extension
-3. View the current work item type hierarchy configured for the project
+3. For work item type settings, you can configure globally or per area path
+4. View the current work item type hierarchy configured for the project
 
 > [!TIP]
-> While configuration is optional, setting up general settings can make hierarchy creation more efficient!
+> While configuration is optional, setting up work item type settings can make hierarchy creation more efficient! You can configure different tags and assignments per area path for team-specific workflows (e.g., Platform, UI, DevOps teams).
 
 ### 3. Create Your First Hierarchy
 

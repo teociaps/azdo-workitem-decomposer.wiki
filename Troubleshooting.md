@@ -97,6 +97,23 @@ Having issues with Work Item Decomposer? This guide helps you quickly resolve co
 - **Recent Changes**: Check if process changes affected available types
 - **Extension Settings**: Review configuration in Project Settings
 
+#### Settings Not Applying to Specific Area Paths
+
+**Solutions:**
+
+- **Area Path Check**: Verify the work item's area path matches your work item type configuration
+- **Global Defaults**: Ensure global work item type settings are configured as fallback
+- **Settings Panel**: Use area path selector in Work Item Types settings to verify configuration
+- **Refresh Cache**: Clear browser cache and refresh Project Settings
+
+#### Unexpected Tag or Assignment Behavior
+
+**Solutions:**
+
+- **Area Path Configuration**: Verify work item type settings for the work item's specific area path
+- **Inheritance Mode**: Check tag inheritance option (None, Parent, All Ancestors)
+- **Global vs Specific**: Confirm which work item type configuration is being used (global or area-specific)
+
 #### Field Validation Errors
 
 **Solutions:**

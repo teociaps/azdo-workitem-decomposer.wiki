@@ -96,6 +96,26 @@ When you use the decomposer from Query results there is no team selection availa
 - ✅ **Flexible settings** - Configure in Project Settings for your team's needs
 - ✅ **Child protection** - Option to require confirmation only for items with children
 
+### Q: Can I configure different settings for different teams?
+
+**A:** Yes! Work item type settings (tags and assignments) support area path-based configuration:
+
+- ✅ **Global Defaults** - Set baseline tags and assignments that apply everywhere
+- ✅ **Area Path-Specific** - Override global settings for specific team areas
+- ✅ **Independent Settings** - Each area can have unique tags and assignment rules
+
+> [!NOTE]
+> Area path configuration is available only for work item type settings (tags and assignments). Other settings like comments, delete confirmation, and batch creation are configured globally.
+
+### Q: How do area path settings work?
+
+**A:** Work item type settings follow a clear inheritance pattern:
+
+1. **Check current area path** - Look for configuration at the work item's area path
+2. **Use global defaults** - If not found, use global settings
+
+This allows you to set organization-wide defaults while customizing for specific teams.
+
 ## ⚡ Performance
 
 ### Q: The extension seems slow. How to improve performance?

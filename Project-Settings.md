@@ -75,14 +75,14 @@ Set up safety measures to prevent accidental work item deletions.
 
 ### 🏷️ [Work Item Types](Project-Settings-Work-Item-Types)
 
-Manage work item type configurations, automatic tagging, and assignment behavior.
+Manage work item type configurations, automatic tagging, and assignment behavior. Configure settings globally or customize per area path for team-specific workflows.
 
 **Key Features:**
 
-- Automatic tag assignment
-- Tag inheritance options
-- Assignment settings per work item type
-- Visual management interface
+- Area path-based configuration
+- Automatic tag assignment with inheritance options
+- Assignment settings per work item type and area path
+- Visual management interface with area path selector
 
 ### 📊 [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
 

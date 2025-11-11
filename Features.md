@@ -32,6 +32,7 @@ Transform how you create and manage work item hierarchies in Azure DevOps with p
 ✅ **Stay Consistent** - Build standardized structures across your entire organization  
 ✅ **Work Anywhere** - Available from every Azure DevOps work item view  
 ✅ **Universal Support** - Compatible with all process templates and custom configurations  
+✅ **Team-Specific Tags & Assignments** - Configure work item type settings per area path  
 ✅ **Safe Operations** - Configurable safety measures with visual feedback prevent accidental work item removal
 
 ## How It Works
