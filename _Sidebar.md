@@ -8,6 +8,7 @@
 - [Project Settings](Project-Settings)
   - [Permission Management](Project-Settings-Permissions)
   - [Comment Configuration](Project-Settings-Comments)
+  - [Batch Creation](Project-Settings-Batch-Creation)
   - [Delete Confirmation](Project-Settings-Delete-Confirmation)
   - [Work Item Types](Project-Settings-Work-Item-Types)
   - [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
