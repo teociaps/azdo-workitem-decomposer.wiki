@@ -28,6 +28,7 @@ The extension settings are organized into specialized areas for better manageabi
 Project Settings
 ├── 🔐 Permission Management - Who can modify settings
 ├── 💬 Comment Configuration - Automatic comments on work items
+├── ⚡️ Batch Creation - Parallel and fast creation
 ├── ⚠️ Delete Confirmation - Safety measures for deletions
 ├── 🏷️ Work Item Types - Tagging, and assignments
 └── 📊 Hierarchy Viewer - View work item relationships
