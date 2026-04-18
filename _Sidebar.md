@@ -11,12 +11,13 @@
   - [Batch Creation](Project-Settings-Batch-Creation)
   - [Delete Confirmation](Project-Settings-Delete-Confirmation)
   - [Work Item Types](Project-Settings-Work-Item-Types)
-  - [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
+  - [WIT Hierarchy](Project-Settings-WIT-Hierarchy)
 
 ### ✨ Features
 
 - [Overview](Features)
   - [One-Click Decomposition](Features-One-Click-Decomposition)
+  - [Text Hierarchy (BETA)](Features-Text-Hierarchy)
   - [Universal Compatibility](Features-Universal-Compatibility)
   - [Keyboard Support](Features-Keyboard-Support)
 

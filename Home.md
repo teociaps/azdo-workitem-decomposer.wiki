@@ -18,7 +18,8 @@
 | What You Can Do                    | How to Do It                                         |
 | ---------------------------------- | ---------------------------------------------------- |
 | **Create multi-level hierarchies** | Right-click any work item → "Decompose work item"    |
-| **Design and build structures**    | Design structure & click "Save"         |
+| **Design and build structures**    | Design structure & click "Save"                      |
+| **Paste AI-generated hierarchies** | Use Text Hierarchy to import structured text  |
 | **Use with any process**           | Works with all Azure DevOps processes & work types   |
 | **Navigate with keyboard**         | Tab, arrows, Enter, Escape for power users           |
 | **Configure extension settings**   | Project Settings → Extensions → Work Item Decomposer |
@@ -41,13 +42,14 @@
 
 ## 🏆 Key Benefits
 
-✅ **Save Time** - Create complex hierarchies in seconds, not minutes  
-✅ **Stay Consistent** - Build standardized structures every time  
-✅ **Work Anywhere** - Available in Boards, Backlogs, Sprints, and Queries  
-✅ **Fully Customizable** - Supports all work item types and processes  
-✅ **Team-Specific Settings** - Configure work item tags and assignments per area path  
-✅ **Keyboard Friendly** - Full keyboard navigation for power users  
-✅ **Theme Aware** - Beautiful in both light and dark themes  
+✅ **Save Time** - Create complex hierarchies in seconds, not minutes
+✅ **AI-Powered Planning** - Paste AI-generated breakdowns for instant work item creation
+✅ **Stay Consistent** - Build standardized structures every time
+✅ **Work Anywhere** - Available in Boards, Backlogs, Sprints, and Queries
+✅ **Fully Customizable** - Supports all work item types and processes
+✅ **Team-Specific Settings** - Configure work item tags and assignments per area path
+✅ **Keyboard Friendly** - Full keyboard navigation for power users
+✅ **Theme Aware** - Beautiful in both light and dark themes
 ✅ **Safe Operations** - Configurable delete confirmation prevents accidental removals
 
 > [!TIP]

@@ -7,7 +7,12 @@ Transform how you create and manage work item hierarchies in Azure DevOps with p
 
 ## Core Capabilities
 
-<table>  <tr>
+<table>
+  <tr>
+    <td align="center">📝</td>
+    <td><b><a href="Features-Text-Hierarchy">Text Hierarchy (BETA)</a></b><br/>Ask ChatGPT, Copilot, or any AI to break down your feature—then paste the result and get perfectly linked work items in one click.</td>
+  </tr>
+  <tr>
     <td align="center" width="50">🪄</td>
     <td><b><a href="Features-One-Click-Decomposition">One-Click Decomposition</a></b><br/>Transform any work item into a structured hierarchy with a single action—no more manual linking or repetitive setup.</td>
   </tr>

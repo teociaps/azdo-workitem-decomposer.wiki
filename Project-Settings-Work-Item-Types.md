@@ -115,7 +115,7 @@ The extension automatically handles migration from older settings formats:
 ## 📚 Related Settings
 
 - [Permission Management](Project-Settings-Permissions) - Control who can modify settings
-- [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer) - View work item relationships
+- [WIT Hierarchy](Project-Settings-WIT-Hierarchy) - View work item relationships
 - [Comment Configuration](Project-Settings-Comments) - Automatic comments
 
 ---

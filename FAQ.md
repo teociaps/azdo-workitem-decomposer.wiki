@@ -23,6 +23,25 @@ Quick answers to common questions about Work Item Decomposer. For more help, vis
 
 ## 🔧 Core Features
 
+### Q: What is Text Hierarchy and how do I use it?
+
+**A:** Text Hierarchy (BETA) lets you paste structured text to create work item hierarchies instantly:
+
+1. **Open decomposer** - Right-click a work item → "Decompose work item"
+2. **Click "Create Hierarchy from Text"** - Opens the text input modal
+3. **Enter text** - Use the format `Type: Title` with dashes for nesting
+4. **Create** - Validate and convert to work items
+
+**Example text:**
+```
+User Story: Login Feature
+-Task: Design login form
+-Task: Implement authentication
+```
+
+> [!TIP]
+> Visit Project Settings → WIT Hierarchy for format guides, examples, and AI prompt templates.
+
 ### Q: What work item types can I create?
 
 **A:** All types in your Azure DevOps project:
@@ -182,6 +201,70 @@ This allows you to set organization-wide defaults while customizing for specific
 3. **Verify extension version**:
    - Check the extension version in Organization Settings
    - Compare with the [latest release](https://github.com/teociaps/azdo-workitem-decomposer/releases)
+
+## 📝 Text Hierarchy
+
+### Q: What text formats are supported for Text Hierarchy?
+
+**A:** The feature uses a specific format:
+
+- **Pattern:** `Type: Title` (e.g., `Task: Implement login`)
+- **Nesting:** Use dashes to indicate depth (`-`, `--`, `---`, etc.)
+- **Root level:** First-level children have no dash
+- **Type names:** Case-insensitive
+
+**Example:**
+```
+User Story: Login Module
+-Task: Design login form
+-Task: Implement authentication
+--Task: Add validation
+```
+
+### Q: Why am I getting "Unknown type" errors?
+
+**A:** This happens when the type name doesn't match your project's work item types. Solutions:
+
+- Check the **Usable Types** list in Project Settings → WIT Hierarchy → "How it Works" tab
+- Type names are case-insensitive, but must match your process types exactly
+- Common types: Task, User Story, Bug, Feature, Epic (varies by process)
+
+### Q: Why am I getting "Invalid nesting" errors?
+
+**A:** This means a child type isn't allowed under the specified parent. Solutions:
+
+- Review your process configuration for valid parent-child relationships
+- Check the WIT Hierarchy page to see allowed relationships
+- Adjust the type or move the item to a valid parent
+
+### Q: Can I save my own templates for Text Hierarchy?
+
+**A:** Custom templates are coming soon! Currently, you can:
+
+- Use the built-in examples in the WIT Hierarchy's "Examples" tab
+- Copy the AI prompt templates from the "Use with AI" tab
+- Share template text with your team manually
+
+### Q: How do I use AI to generate hierarchies?
+
+**A:** Follow these steps:
+
+1. Go to **Project Settings → WIT Hierarchy** and screenshot your type hierarchy
+2. Use the prompt templates in the **"Use with AI"** tab
+3. Share the screenshot with your AI assistant along with the prompt
+4. Paste the AI output into the text hierarchy modal
+
+### Q: Why isn't AI directly integrated into the extension?
+
+**A:** This is intentional to give you maximum flexibility:
+
+- **Freedom of choice** - Use any AI you prefer (ChatGPT, Claude, Copilot, Gemini, etc.)
+- **No vendor lock-in** - We don't tie you to a specific provider
+- **Free to use** - Integrating AI APIs would require costs passed on as a paid feature
+- **Privacy** - Your project data stays between you and your chosen AI
+
+> [!NOTE]
+> This approach lets you leverage your existing AI subscriptions or even free tiers, while keeping the extension completely free.
 
 ### Q: Why don't I see the latest version installed?
 

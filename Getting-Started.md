@@ -59,12 +59,24 @@ Let's create a simple hierarchy:
 
 1. **Select a work item** - Navigate to any work item in your project
 2. **Open the decomposer** - Right-click and select "Decompose work item"
-3. **Build your structure**:
+3. **Build your structure** (choose one method):
+
+   **Option A: Manual Creation**
    - Click **"+"** (Add Child) to add items beneath the current level
    - Choose the work item type from the dropdown
    - Enter a title for the new item
    - Use **"+"** (Add Child) to add children to current level items
+
+   **Option B: Text Hierarchy (BETA)**
+   - Click the **"Create hierarchy from text"** button in the decomposer panel
+   - Enter text using the format `Type: Title` with dashes for nesting
+   - Review validation feedback and click **Create**
+   - Visit Project Settings → WIT Hierarchy for examples and AI prompts
+
 4. **Save your hierarchy** - Click **"Save"** when ready
+
+> [!TIP]
+> The Text Hierarchy feature lets you create complex structures faster by pasting AI-generated breakdowns. See [Text Hierarchy](Features-Text-Hierarchy) for details.
 
 ## 🎨 Interface Overview
 
@@ -74,6 +86,7 @@ Let's create a simple hierarchy:
 - **Work Item Types**: Dropdown menus for selecting item types
 - **Action Buttons**: Add, remove, promote, and demote items
 - **Title Fields**: Editable names for each work item
+- **Text Hierarchy**: Import AI-generated or manually typed hierarchies (BETA)
 
 <br />
 <p align="center">
@@ -89,6 +102,7 @@ The extension supports full keyboard navigation. Press **`Alt + H`** while in th
 Now that you're set up, explore these topics:
 
 - **[Features](Features)** - Learn about all available features
+- **[Text Hierarchy](Features-Text-Hierarchy)** - Create hierarchies from structured text
 - **[Project Settings](Project-Settings)** - Advanced configuration options
 
 ---

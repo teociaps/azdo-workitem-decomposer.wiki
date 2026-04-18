@@ -31,7 +31,7 @@ Project Settings
 ├── ⚡️ Batch Creation - Parallel and fast creation
 ├── ⚠️ Delete Confirmation - Safety measures for deletions
 ├── 🏷️ Work Item Types - Tagging, and assignments
-└── 📊 Hierarchy Viewer - View work item relationships
+└── 📊 WIT Hierarchy - View work item relationships & Text Hierarchy
 ```
 
 ### 🔐 [Permission Management](Project-Settings-Permissions)
@@ -85,9 +85,9 @@ Manage work item type configurations, automatic tagging, and assignment behavior
 - Assignment settings per work item type and area path
 - Visual management interface with area path selector
 
-### 📊 [Hierarchy Viewer](Project-Settings-Hierarchy-Viewer)
+### 📊 [WIT Hierarchy](Project-Settings-WIT-Hierarchy)
 
-View and understand your project's work item type relationships.
+View and understand your project's work item type relationships, and access the Text Hierarchy feature for text-based hierarchy creation.
 
 **Key Features:**
 
