@@ -4,7 +4,7 @@ Paste structured text directly into the decomposer to create a full work item hi
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/how-it-works_text-hierarchy.gif" alt="How It Works" width="40%" style="border-radius: 6px; box-shadow:0 0 15px #000000a0;" />
+  <img src="https://raw.githubusercontent.com/teociaps/azdo-workitem-decomposer/main/assets/how-it-works_text-hierarchy.gif" alt="How It Works" width="70%" />
 </p>
 
 ## Overview
