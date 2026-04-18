@@ -42,14 +42,14 @@
 
 ## 🏆 Key Benefits
 
-✅ **Save Time** - Create complex hierarchies in seconds, not minutes
-✅ **AI-Powered Planning** - Paste AI-generated breakdowns for instant work item creation
-✅ **Stay Consistent** - Build standardized structures every time
-✅ **Work Anywhere** - Available in Boards, Backlogs, Sprints, and Queries
-✅ **Fully Customizable** - Supports all work item types and processes
-✅ **Team-Specific Settings** - Configure work item tags and assignments per area path
-✅ **Keyboard Friendly** - Full keyboard navigation for power users
-✅ **Theme Aware** - Beautiful in both light and dark themes
+✅ **Save Time** - Create complex hierarchies in seconds, not minutes  
+✅ **AI-Powered Planning** - Paste AI-generated breakdowns for instant work item creation  
+✅ **Stay Consistent** - Build standardized structures every time  
+✅ **Work Anywhere** - Available in Boards, Backlogs, Sprints, and Queries  
+✅ **Fully Customizable** - Supports all work item types and processes  
+✅ **Team-Specific Settings** - Configure work item tags and assignments per area path  
+✅ **Keyboard Friendly** - Full keyboard navigation for power users  
+✅ **Theme Aware** - Beautiful in both light and dark themes  
 ✅ **Safe Operations** - Configurable delete confirmation prevents accidental removals
 
 > [!TIP]
