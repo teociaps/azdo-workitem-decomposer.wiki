@@ -4,18 +4,25 @@ This page tracks all releases of the Azure DevOps Work Item Decomposer extension
 
 ## Current Release
 
-### [Version 1.4.0](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.0)
+### [Version 1.4.1](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.1)
 
-**Released:** 18th April 2026
+**Released:** 6th August 2026
 
-🚀 **Features & Fixes** - This release introduces Text Hierarchy (BETA) for instant hierarchy creation from structured text, enhanced validation, WIT Hierarchy integration, and includes minor enhancements and security updates.
+🐛 **Bug Fixes & Security Updates** - This patch release fixes work item type hierarchy handling to correctly respect Work Item Types disabled in the Azure DevOps project, and updates dependencies to address multiple security vulnerabilities.
 
-[**📝 View Full Release Notes**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.0)
+[**📝 View Full Release Notes**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.1)
 
 ## Previous Releases
 
 <details>
 <summary><strong>View All Previous Releases</strong></summary>
+
+### ○ [Version 1.4.0](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.0)
+
+**Released:** 18th April 2026
+
+🚀 **Features & Fixes** - This release introduces Text Hierarchy (BETA) for instant hierarchy creation from structured text, enhanced validation, WIT Hierarchy integration, and includes minor enhancements and security updates.
+[**📝 View Release Notes**](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.0)
 
 ### ○ [Version 1.3.0](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.3.0)
 
