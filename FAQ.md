@@ -102,6 +102,14 @@ User Story: Login Module
 - Check the WIT Hierarchy page to see allowed relationships
 - Adjust the type or move the item to a valid parent
 
+### Q: Why can't I use a work item type I see in the hierarchy tree?
+
+**A:** Azure DevOps lets project administrators disable a work item type (for example after replacing it with a custom type). Disabled types are still shown in the WIT Hierarchy tree and in the Work Item Types settings for reference, but they can't be used to create work items:
+
+- Look for the greyed-out styling and a **"Disabled"** badge next to the type name
+- Disabled types are excluded from the "add child" picker, the promote/demote type picker, and Text Hierarchy creation
+- Pasting text that names a disabled type returns a specific error explaining it's disabled, rather than "Unknown type"
+
 ### Q: Can I save my own templates for Text Hierarchy?
 
 **A:** Custom templates are coming soon! Currently, you can:

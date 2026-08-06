@@ -15,6 +15,7 @@ The WIT Hierarchy page displays work item relationships as a visual tree:
 - **Work Item Type Hierarchy** - Parent-child relationships
 - **Allowed Relationships** - Valid work item type connections
 - **Custom Process Types** - Organization-specific work item types
+- **Disabled Work Item Types** - Shown greyed out with a "Disabled" badge for reference; excluded from pickers (add child, promote/demote) and Text Hierarchy creation
 
 > [!NOTE]
 > The WIT Hierarchy reflects the work item relationships for the current project and shows the project-level Bugs configuration (Project Settings does not include a team selection).
