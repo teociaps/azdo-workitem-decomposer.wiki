@@ -6,7 +6,7 @@ This page tracks all releases of the Azure DevOps Work Item Decomposer extension
 
 ### [Version 1.4.1](https://github.com/teociaps/azdo-workitem-decomposer/releases/tag/v1.4.1)
 
-**Released:** 6th August 2026
+**Released:** 7th August 2026
 
 🐛 **Bug Fixes & Security Updates** - This patch release fixes work item type hierarchy handling to correctly respect Work Item Types disabled in the Azure DevOps project, and updates dependencies to address multiple security vulnerabilities.
 
